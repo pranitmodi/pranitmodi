@@ -1,9 +1,9 @@
 Hey there! 👋 
 
-I'm Pranit Modi - a software engineer obsessed with building **weird**, **fun**, and occasionally **useful** things. I ship for laughs, learning, and the love of building.
+I'm Pranit Modi — a software engineer obsessed with building real-world tools. I build things that teach me something new, solve problems I care about, or just scratch an itch I couldn’t ignore.
 
 When I’m not working on large-scale systems, I’m probably:
-- Thinking about how markets, finance, and tech intersect
+- Thinking and studying about financial markets.
 - Studying systems and architecture so I can build better tools
 - Working on another side project I thought of at 2 AM
 
