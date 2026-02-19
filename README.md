@@ -13,6 +13,10 @@ When I’m not working on large-scale systems, I’m probably:
 An all-in-one financial tracking tool that helps you track net worth, investments, and transactions with ease.  
 `Practical finance tool • Users love simplicity`
 
+**🗺️ [LearnMap](https://learnmap.project93.in/)**  
+A tool to design your own learning path — enter a topic, generate an interactive mind map with AI, and follow structured YouTube learning tracks while tracking progress locally. Built on the belief that knowledge is free — structure is the real unlock.  
+`Learning infrastructure • Built for curious minds`
+
 **🤖 [Bookmark AI](https://bookmarkai.netlify.app/)**  
 An AI-powered bookmark manager — organizes, summarizes, and enhances your saved links.  
 `Smart bookmarking • Early adopters engaged`
